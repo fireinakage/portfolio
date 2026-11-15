@@ -132,7 +132,7 @@ img {
     width: 500px;
 }
 
-button {
+/* button {
     margin: 15px;
     color: #FFFFFF;
     background: #2f2f7e;
@@ -144,7 +144,7 @@ button {
     font-variation-settings:
         "wdth" 100;
     overflow-x: hidden;
-}
+} */
 
 button:hover {
     background: #4c4ca8;
@@ -278,3 +278,161 @@ table a:hover {
         width: 75%;
     }
 } */
+
+
+.collapsible {
+  background-color: var(--sunlit-clay);
+  color: var(--rich-mahogany);
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 25px;
+  display: block;
+  font-family: "Sour Gummy", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+.collapsible:active {
+  color: black;
+  border-inline: inset;
+  border-color: black;
+  box-sizing: border-box;
+  text-align: left;
+  outline: none;
+  font-size: 25px;
+  padding: 18px;
+  font-family: "Sour Gummy", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+.active, .collapsible:hover {
+  background-color: var(--sunlit-clay);
+}
+
+.collapsible:after {
+  content: '\002B';
+  color: var(--rich-mahogany);
+  font-weight: bold;
+  float: right;
+  margin-left: auto;
+  background-color: (--sunlit-clay);
+}
+
+.active:after {
+  content: "\2212";
+  background-color: (--sunlit-clay)
+}
+
+.content {
+  padding: 0 18px;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+  background-color: var(--sunlit-clay);
+  font-size: 25px;
+  color: var(--rich-mahogany)
+}
+
+/* .collapsesec {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+} */
+
+.collapsibleodd:active {
+  color: black;
+  border-inline: inset;
+  border-color: black;
+  box-sizing: border-box;
+  text-align: left;
+  outline: none;
+  font-size: 25px;
+  padding: 18px;
+  font-family: "Sour Gummy", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+.collapsibleodd .active, .collapsibleodd:hover {
+  background-color: var(--pumpkin-spice);
+}
+
+.collapsibleodd:after {
+  content: '\002B';
+  color: var(--rich-mahogany);
+  font-weight: bold;
+  float: right;
+  margin-left: auto;
+}
+
+.collapsibleodd {
+  background-color: var(--pumpkin-spice);
+  color: var(--rich-mahogany);
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 25px;
+  display: block;
+  font-family: "Sour Gummy", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+.content1 {
+    background-color: var(--pumpkin-spice);
+    padding: 0 18px;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+  font-size: 25px;
+}
+
+.table {
+    border: var(--rich-mahogany) 4px solid;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    margin: 5px;
+    margin-bottom: 15px;
+}
+
+.tableheader {
+background-color: var(--rich-mahogany);
+  color: var(--navajo-white);
+  padding: 18px;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 25px;
+  display: block;
+  font-family: "Sour Gummy", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+a {
+    color: var(--molten-lava)
+}
