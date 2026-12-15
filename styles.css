@@ -380,7 +380,7 @@ table a:hover {
 }
 
 .collapsibleodd {
-  background-color: rgb(218, 126, 69));
+  background-color: rgb(218, 126, 69);
   color: var(--rich-mahogany);
   cursor: pointer;
   padding: 18px;
